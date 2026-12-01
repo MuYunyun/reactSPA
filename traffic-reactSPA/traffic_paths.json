@@ -2,14 +2,20 @@
   {
     "path": "/MuYunyun/reactSPA",
     "title": "Overview",
-    "count": 8,
-    "uniques": 8
+    "count": 7,
+    "uniques": 7
   },
   {
     "path": "/MuYunyun/reactSPA/issues",
     "title": "/issues",
     "count": 4,
     "uniques": 4
+  },
+  {
+    "path": "/MuYunyun/reactSPA/pulls",
+    "title": "/pulls",
+    "count": 3,
+    "uniques": 3
   },
   {
     "path": "/muyunyun/reactspa",
@@ -26,12 +32,6 @@
   {
     "path": "/MuYunyun/reactSPA/compare/master...traffic",
     "title": "/compare/master...traffic",
-    "count": 2,
-    "uniques": 2
-  },
-  {
-    "path": "/MuYunyun/reactSPA/pulls",
-    "title": "/pulls",
     "count": 2,
     "uniques": 2
   },
