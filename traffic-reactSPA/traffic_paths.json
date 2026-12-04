@@ -14,14 +14,20 @@
   {
     "path": "/MuYunyun/reactSPA/pulls",
     "title": "/pulls",
-    "count": 4,
-    "uniques": 4
+    "count": 3,
+    "uniques": 3
   },
   {
     "path": "/muyunyun/reactspa",
     "title": "Overview",
     "count": 3,
     "uniques": 3
+  },
+  {
+    "path": "/MuYunyun/reactSPA/commit/72baf0bcf54c85b82f675f8e15a42cd38b5f0783",
+    "title": "/commit/72baf0bcf54c85b82f675f8e15a42cd38b5f0783",
+    "count": 2,
+    "uniques": 2
   },
   {
     "path": "/MuYunyun/reactSPA/commit/ebf7d888c3d8bda52f89956892908802727f6293",
@@ -50,12 +56,6 @@
   {
     "path": "/MuYunyun/reactSPA/blob/master/.prettierrc",
     "title": "/blob/master/.prettierrc",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/MuYunyun/reactSPA/blob/master/.travis.yml",
-    "title": "/blob/master/.travis.yml",
     "count": 1,
     "uniques": 1
   }
