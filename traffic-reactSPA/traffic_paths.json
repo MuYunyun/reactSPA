@@ -2,8 +2,14 @@
   {
     "path": "/MuYunyun/reactSPA",
     "title": "Overview",
-    "count": 8,
-    "uniques": 8
+    "count": 7,
+    "uniques": 7
+  },
+  {
+    "path": "/MuYunyun/reactSPA/issues",
+    "title": "/issues",
+    "count": 3,
+    "uniques": 3
   },
   {
     "path": "/MuYunyun/reactSPA/pulls",
@@ -16,6 +22,12 @@
     "title": "Overview",
     "count": 3,
     "uniques": 3
+  },
+  {
+    "path": "/MuYunyun/reactSPA/blob/master/README.md",
+    "title": "/blob/master/README.md",
+    "count": 2,
+    "uniques": 2
   },
   {
     "path": "/MuYunyun/reactSPA/commit/72baf0bcf54c85b82f675f8e15a42cd38b5f0783",
@@ -36,12 +48,6 @@
     "uniques": 2
   },
   {
-    "path": "/MuYunyun/reactSPA/issues",
-    "title": "/issues",
-    "count": 2,
-    "uniques": 2
-  },
-  {
     "path": "/MuYunyun/reactSPA/blob/274c00870853638fb0f77df8497f911eb560b617/src/common/pages/music/index.js",
     "title": "/blob/274c00870853638fb0f77df8497f911eb560b617/src/common/pages/music/index.js",
     "count": 1,
@@ -50,12 +56,6 @@
   {
     "path": "/MuYunyun/reactSPA/blob/master/.eslintrc",
     "title": "/blob/master/.eslintrc",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/MuYunyun/reactSPA/blob/master/.prettierrc",
-    "title": "/blob/master/.prettierrc",
     "count": 1,
     "uniques": 1
   }
