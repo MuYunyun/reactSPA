@@ -6,14 +6,14 @@
     "uniques": 7
   },
   {
-    "path": "/MuYunyun/reactSPA/issues",
-    "title": "/issues",
-    "count": 3,
-    "uniques": 3
-  },
-  {
     "path": "/MuYunyun/reactSPA/pulls",
     "title": "/pulls",
+    "count": 5,
+    "uniques": 5
+  },
+  {
+    "path": "/MuYunyun/reactSPA/issues",
+    "title": "/issues",
     "count": 3,
     "uniques": 3
   },
@@ -48,14 +48,14 @@
     "uniques": 2
   },
   {
-    "path": "/MuYunyun/reactSPA/blob/274c00870853638fb0f77df8497f911eb560b617/src/common/pages/music/index.js",
-    "title": "/blob/274c00870853638fb0f77df8497f911eb560b617/src/common/pages/music/index.js",
+    "path": "/MuYunyun/reactSPA/blob/master/.eslintrc",
+    "title": "/blob/master/.eslintrc",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/MuYunyun/reactSPA/blob/master/.eslintrc",
-    "title": "/blob/master/.eslintrc",
+    "path": "/MuYunyun/reactSPA/blob/master/.prettierrc",
+    "title": "/blob/master/.prettierrc",
     "count": 1,
     "uniques": 1
   }
