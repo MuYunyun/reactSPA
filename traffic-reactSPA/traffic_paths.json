@@ -2,26 +2,26 @@
   {
     "path": "/MuYunyun/reactSPA",
     "title": "Overview",
-    "count": 7,
-    "uniques": 7
+    "count": 8,
+    "uniques": 8
   },
   {
     "path": "/MuYunyun/reactSPA/pulls",
     "title": "/pulls",
     "count": 5,
-    "uniques": 5
+    "uniques": 4
   },
   {
     "path": "/MuYunyun/reactSPA/issues",
     "title": "/issues",
-    "count": 3,
+    "count": 4,
     "uniques": 3
   },
   {
     "path": "/MuYunyun/reactSPA/blob/master/README.md",
     "title": "/blob/master/README.md",
-    "count": 2,
-    "uniques": 2
+    "count": 3,
+    "uniques": 3
   },
   {
     "path": "/MuYunyun/reactSPA/commit/72baf0bcf54c85b82f675f8e15a42cd38b5f0783",
@@ -32,12 +32,6 @@
   {
     "path": "/MuYunyun/reactSPA/commit/ebf7d888c3d8bda52f89956892908802727f6293",
     "title": "/commit/ebf7d888c3d8bda52f89956892908802727f6293",
-    "count": 2,
-    "uniques": 2
-  },
-  {
-    "path": "/MuYunyun/reactSPA/compare/master...traffic",
-    "title": "/compare/master...traffic",
     "count": 2,
     "uniques": 2
   },
@@ -56,6 +50,12 @@
   {
     "path": "/MuYunyun/reactSPA/blob/master/.travis.yml",
     "title": "/blob/master/.travis.yml",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/MuYunyun/reactSPA/blob/master/LICENSE",
+    "title": "/blob/master/LICENSE",
     "count": 1,
     "uniques": 1
   }
