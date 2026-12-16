@@ -2,13 +2,13 @@
   {
     "path": "/MuYunyun/reactSPA",
     "title": "Overview",
-    "count": 10,
-    "uniques": 9
+    "count": 12,
+    "uniques": 10
   },
   {
-    "path": "/MuYunyun/reactSPA/pulls",
-    "title": "/pulls",
-    "count": 5,
+    "path": "/MuYunyun/reactSPA/issues",
+    "title": "/issues",
+    "count": 4,
     "uniques": 4
   },
   {
@@ -18,10 +18,10 @@
     "uniques": 3
   },
   {
-    "path": "/MuYunyun/reactSPA/issues",
-    "title": "/issues",
+    "path": "/MuYunyun/reactSPA/pulls",
+    "title": "/pulls",
     "count": 3,
-    "uniques": 3
+    "uniques": 2
   },
   {
     "path": "/MuYunyun/reactSPA/commit/72baf0bcf54c85b82f675f8e15a42cd38b5f0783",
@@ -30,20 +30,20 @@
     "uniques": 2
   },
   {
-    "path": "/MuYunyun/reactSPA/blob/master/package.json",
-    "title": "/blob/master/package.json",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/MuYunyun/reactSPA/blob/master/src/common/pages/waterfall/index.js",
-    "title": "/blob/master/src/common/pages/waterfall/index.js",
-    "count": 1,
-    "uniques": 1
+    "path": "/muyunyun/reactspa",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 2
   },
   {
     "path": "/MuYunyun/reactSPA/issues/16",
     "title": "/issues/16",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/MuYunyun/reactSPA/issues/17",
+    "title": "/issues/17",
     "count": 1,
     "uniques": 1
   },
