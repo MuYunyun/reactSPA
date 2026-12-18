@@ -2,14 +2,14 @@
   {
     "path": "/MuYunyun/reactSPA",
     "title": "Overview",
-    "count": 12,
-    "uniques": 10
+    "count": 13,
+    "uniques": 11
   },
   {
     "path": "/MuYunyun/reactSPA/issues",
     "title": "/issues",
-    "count": 4,
-    "uniques": 4
+    "count": 5,
+    "uniques": 5
   },
   {
     "path": "/MuYunyun/reactSPA/blob/master/README.md",
@@ -21,12 +21,6 @@
     "path": "/MuYunyun/reactSPA/pulls",
     "title": "/pulls",
     "count": 3,
-    "uniques": 2
-  },
-  {
-    "path": "/MuYunyun/reactSPA/commit/72baf0bcf54c85b82f675f8e15a42cd38b5f0783",
-    "title": "/commit/72baf0bcf54c85b82f675f8e15a42cd38b5f0783",
-    "count": 2,
     "uniques": 2
   },
   {
@@ -56,6 +50,12 @@
   {
     "path": "/MuYunyun/reactSPA/issues/22",
     "title": "/issues/22",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/MuYunyun/reactSPA/issues/30",
+    "title": "/issues/30",
     "count": 1,
     "uniques": 1
   }
