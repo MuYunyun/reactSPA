@@ -2,38 +2,32 @@
   {
     "path": "/MuYunyun/reactSPA",
     "title": "Overview",
-    "count": 14,
-    "uniques": 12
+    "count": 15,
+    "uniques": 13
   },
   {
     "path": "/MuYunyun/reactSPA/issues",
     "title": "/issues",
-    "count": 5,
-    "uniques": 4
+    "count": 6,
+    "uniques": 5
   },
   {
     "path": "/MuYunyun/reactSPA/pulls",
     "title": "/pulls",
-    "count": 4,
-    "uniques": 2
+    "count": 5,
+    "uniques": 3
   },
   {
     "path": "/MuYunyun/reactSPA/blob/master/README.md",
     "title": "/blob/master/README.md",
-    "count": 3,
-    "uniques": 3
+    "count": 2,
+    "uniques": 2
   },
   {
     "path": "/muyunyun/reactspa",
     "title": "Overview",
     "count": 2,
     "uniques": 2
-  },
-  {
-    "path": "/MuYunyun/reactSPA/issues/16",
-    "title": "/issues/16",
-    "count": 1,
-    "uniques": 1
   },
   {
     "path": "/MuYunyun/reactSPA/issues/17",
@@ -54,8 +48,14 @@
     "uniques": 1
   },
   {
-    "path": "/MuYunyun/reactSPA/issues/30",
-    "title": "/issues/30",
+    "path": "/MuYunyun/reactSPA/issues/39",
+    "title": "/issues/39",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/MuYunyun/reactSPA/issues/45",
+    "title": "/issues/45",
     "count": 1,
     "uniques": 1
   }
