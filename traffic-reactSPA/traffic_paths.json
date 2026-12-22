@@ -2,7 +2,7 @@
   {
     "path": "/MuYunyun/reactSPA",
     "title": "Overview",
-    "count": 15,
+    "count": 14,
     "uniques": 13
   },
   {
@@ -30,6 +30,12 @@
     "uniques": 2
   },
   {
+    "path": "/MuYunyun/reactSPA/blob/master/.github/workflows/traffic2badge.yml",
+    "title": "/blob/master/.github/workflows/traffic2badge.yml",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/MuYunyun/reactSPA/issues/17",
     "title": "/issues/17",
     "count": 1,
@@ -44,12 +50,6 @@
   {
     "path": "/MuYunyun/reactSPA/issues/22",
     "title": "/issues/22",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/MuYunyun/reactSPA/issues/39",
-    "title": "/issues/39",
     "count": 1,
     "uniques": 1
   },
